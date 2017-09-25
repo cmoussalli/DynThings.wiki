@@ -1,5 +1,2 @@
-+1
-+2
-## +3
-
+## Web Site:
 [DynThings.com](http://www.dynthings.com)
